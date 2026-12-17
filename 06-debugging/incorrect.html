@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Information Portal</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Information Portal</h1>
+        <p>Welcome to our academic website.</p>
+    </header>
+
+    <!-- Navigation with broken links -->
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="#student-details">Students</a></li>
+            <li><a href="#contact-info">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Incorrect semantic element and nesting -->
+    <footer>
+
+        <section id="home">
+
+            <h4>Welcome to the Student Portal</h4>
+
+            <p>
+                This portal provides student information.
+
+            <div>
+                Students can view their academic records here.
+            </div>
+            </p>
+
+            <img src="assets/student.jpg" width="200">
+
+        </section>
+
+        <!-- Incorrect use of aside -->
+        <aside id="student-records">
+
+            <h4>Student Records</h4>
+
+            <!-- Incorrect table structure -->
+            <table>
+
+                <thead>
+                    <tr>
+                        <td>Student Name</td>
+                        <td>Roll Number</td>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Ananya Sharma</td>
+                        <td>26CSE001
+
+                    <tr>
+                        <td>Rahul Kumar</td>
+                        <td>26CSE002</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </aside>
+
+        <!-- Form with invalid attributes -->
+        <section id="enquiry">
+
+            <h2>Student Enquiry Form
+
+                <form>
+
+                    <label>Full Name:</label>
+                    <input type="text" id="name" required>
+
+                    <br><br>
+
+                    <label>Email:</label>
+                    <input type="mail" id="email" maxlength="abc">
+
+                    <br><br>
+
+                    <label>Percentage:</label>
+                    <input type="number" id="percentage" min="ten" max="100">
+
+                    <br><br>
+
+                    <button>Submit Form
+
+                </form>
+
+        </section>
+
+        <!-- Contact section -->
+        <section id="contact">
+
+            <h2>Contact Information</h2>
+
+            <p>Email: students@example.com
+
+        </section>
+
+    </footer>
+
+</body>
+
+</html>

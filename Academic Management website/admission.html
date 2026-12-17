@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Admission information and enquiry form">
+    <title>SRM TRP Engineering College | Admissions</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Admissions</h1>
+        <p>Start Your Academic Journey With Us</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./students.html">Students</a></li>
+            <li><a href="./courses.html">Courses</a></li>
+            <li><a href="./admission.html">Admission</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- Admission Instructions -->
+        <section id="instructions">
+            <h2>Admission Instructions</h2>
+
+            <ol>
+                <li>Read the admission eligibility requirements.</li>
+                <li>Select your preferred academic programme.</li>
+                <li>Prepare the required documents.</li>
+                <li>Complete the admission enquiry form.</li>
+                <li>Check admission updates regularly.</li>
+            </ol>
+        </section>
+
+        <!-- Eligibility -->
+        <section id="eligibility">
+            <h2>Eligibility Requirements</h2>
+
+            <ul>
+                <li>Applicants should have completed higher secondary education.</li>
+                <li>Applicants must satisfy the subject requirements of their chosen programme.</li>
+                <li>Admission is subject to the institution's eligibility criteria.</li>
+            </ul>
+        </section>
+
+        <!-- Required Documents -->
+        <section id="documents">
+            <h2>Required Documents</h2>
+
+            <ul>
+                <li>10th Grade Mark Sheet</li>
+                <li>12th Grade Mark Sheet</li>
+                <li>Transfer Certificate</li>
+                <li>Community Certificate, if applicable</li>
+                <li>Passport-size Photograph</li>
+                <li>Government-issued Identity Proof</li>
+            </ul>
+        </section>
+
+        <!-- Contact Information -->
+        <section id="admission-contact">
+            <h2>Admission Contact Information</h2>
+
+            <address>
+                SRM TRP Engineering College<br>
+                Irungalur, Tiruchirappalli, Tamil Nadu<br>
+
+                Email:
+                <a href="mailto:admissions@example.com">
+                    admissions@example.com
+                </a>
+            </address>
+        </section>
+
+        <!-- Admission Enquiry Form -->
+        <section id="enquiry">
+
+            <h2>Admission Enquiry Form</h2>
+
+            <p>
+                Fill in the following details to submit
+                an admission enquiry.
+            </p>
+
+            <form action="admission.html" method="get">
+
+                <!-- Personal Information -->
+                <fieldset>
+
+                    <legend>Personal Information</legend>
+
+                    <label for="fullname">Full Name:</label>
+
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" minlength="3"
+                        maxlength="50" pattern="[A-Za-z][A-Za-z .'-]{2,49}"
+                        title="Enter a name containing 3 to 50 characters." required>
+
+                    <br><br>
+
+                    <label for="email">Email Address:</label>
+
+                    <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+
+                    <br><br>
+
+                    <label for="phone">Phone Number:</label>
+
+                    <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number"
+                        pattern="[6-9][0-9]{9}" title="Enter a valid 10-digit Indian mobile number." required>
+
+                    <br><br>
+
+                    <label for="dob">Date of Birth:</label>
+
+                    <input type="date" id="dob" name="dob" required>
+
+                    <br><br>
+
+                    <label for="address">Residential Address:</label>
+                    <br>
+
+                    <textarea id="address" name="address" rows="4" cols="40" placeholder="Enter your address"
+                        minlength="10" maxlength="200" required></textarea>
+
+                </fieldset>
+
+                <br>
+
+                <!-- Academic Information -->
+                <fieldset>
+
+                    <legend>Academic Information</legend>
+
+                    <label for="course">Select Course:</label>
+
+                    <select id="course" name="course" required>
+
+                        <option value="" disabled selected>
+                            Choose a course
+                        </option>
+
+                        <option value="be-cse">
+                            B.E. Computer Science and Engineering
+                        </option>
+
+                        <option value="be-aiml">
+                            B.E. Artificial Intelligence and Machine Learning
+                        </option>
+
+                        <option value="be-ece">
+                            B.E. Electronics and Communication Engineering
+                        </option>
+
+                        <option value="be-eee">
+                            B.E. Electrical and Electronics Engineering
+                        </option>
+
+                    </select>
+
+                    <br><br>
+
+                    <label for="preferred-course">
+                        Other Course Suggestions:
+                    </label>
+
+                    <input type="text" id="preferred-course" name="preferred-course" list="course-suggestions"
+                        placeholder="Type or select a course">
+
+                    <datalist id="course-suggestions">
+                        <option value="Computer Science and Engineering">
+                        <option value="Artificial Intelligence and Machine Learning">
+                        <option value="Electronics and Communication Engineering">
+                        <option value="Electrical and Electronics Engineering">
+                    </datalist>
+
+                    <br><br>
+
+                    <label for="percentage">
+                        Higher Secondary Percentage:
+                    </label>
+
+                    <input type="number" id="percentage" name="percentage" placeholder="Enter percentage" min="0"
+                        max="100" step="0.01" required>
+
+                    <br><br>
+
+                    <label for="passing-year">Year of Passing:</label>
+
+                    <input type="number" id="passing-year" name="passing-year" min="2000" max="2026" required>
+
+                </fieldset>
+
+                <br>
+
+                <!-- Confirmation -->
+                <fieldset>
+
+                    <legend>Confirmation</legend>
+
+                    <input type="checkbox" id="confirmation" name="confirmation" value="confirmed" required>
+
+                    <label for="confirmation">
+                        I confirm that the information provided
+                        above is accurate.
+                    </label>
+
+                </fieldset>
+
+                <br>
+
+                <!-- Form Buttons -->
+                <button type="submit">Submit Enquiry</button>
+
+                <button type="reset">Reset Form</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SRM TRP Engineering College. All Rights Reserved.</p>
+        <p><a href="./index.html">Return to Home</a></p>
+    </footer>
+
+</body>
+
+</html>

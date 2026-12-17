@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student Registration System">
+    <title>Student Registration System</title>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Student Registration System</h1>
+        <p>Register yourself and become a part of our institution.</p>
+    </header>
+
+    <main>
+
+        <section id="registration">
+
+            <h2>Student Registration Form</h2>
+
+            <p>
+                Please provide the required information
+                to complete your registration.
+            </p>
+
+            <form action="#" method="post" enctype="multipart/form-data">
+
+                <!-- Personal Information -->
+                <fieldset>
+
+                    <legend>Personal Information</legend>
+
+                    <label for="fullname">Full Name:</label>
+
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" minlength="3"
+                        maxlength="50" pattern="[A-Za-z][A-Za-z .'-]{2,49}"
+                        title="Enter a valid name containing 3 to 50 characters." required>
+
+                    <br><br>
+
+                    <label for="email">Email Address:</label>
+
+                    <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+
+                    <br><br>
+
+                    <label for="phone">Phone Number:</label>
+
+                    <input type="tel" id="phone" name="phone" placeholder="Enter 10-digit mobile number"
+                        pattern="[6-9][0-9]{9}" title="Enter a valid 10-digit Indian mobile number." required>
+
+                    <br><br>
+
+                    <label for="password">Password:</label>
+
+                    <input type="password" id="password" name="password" placeholder="Create a password" minlength="8"
+                        maxlength="30" pattern="(?=.*[A-Za-z])(?=.*[0-9]).{8,30}"
+                        title="Password must contain at least 8 characters, including a letter and a number." required>
+
+                    <br><br>
+
+                    <label for="dob">Date of Birth:</label>
+
+                    <input type="date" id="dob" name="dob" required>
+
+                    <br><br>
+
+                    <fieldset>
+
+                        <legend>Gender</legend>
+
+                        <input type="radio" id="male" name="gender" value="male" required>
+
+                        <label for="male">Male</label>
+
+                        <input type="radio" id="female" name="gender" value="female">
+
+                        <label for="female">Female</label>
+
+                        <input type="radio" id="other" name="gender" value="other">
+
+                        <label for="other">Other</label>
+
+                    </fieldset>
+
+                </fieldset>
+
+                <br>
+
+                <!-- Academic Information -->
+                <fieldset>
+
+                    <legend>Academic Information</legend>
+
+                    <label for="course">Select Course:</label>
+
+                    <select id="course" name="course" required>
+
+                        <option value="" disabled selected>
+                            Choose your course
+                        </option>
+
+                        <option value="cse">
+                            Computer Science and Engineering
+                        </option>
+
+                        <option value="aiml">
+                            Artificial Intelligence and Machine Learning
+                        </option>
+
+                        <option value="ece">
+                            Electronics and Communication Engineering
+                        </option>
+
+                        <option value="eee">
+                            Electrical and Electronics Engineering
+                        </option>
+
+                        <option value="it">
+                            Information Technology
+                        </option>
+
+                    </select>
+
+                    <br><br>
+
+                    <label for="address">Residential Address:</label>
+
+                    <br>
+
+                    <textarea id="address" name="address" rows="4" cols="40" placeholder="Enter your complete address"
+                        minlength="10" maxlength="200" required></textarea>
+
+                </fieldset>
+
+                <br>
+
+                <!-- Technical Skills -->
+                <fieldset>
+
+                    <legend>Technical Skills</legend>
+
+                    <p>Select the skills you are familiar with:</p>
+
+                    <input type="checkbox" id="html" name="skills" value="html">
+                    <label for="html">HTML</label>
+
+                    <br>
+
+                    <input type="checkbox" id="css" name="skills" value="css">
+                    <label for="css">CSS</label>
+
+                    <br>
+
+                    <input type="checkbox" id="javascript" name="skills" value="javascript">
+                    <label for="javascript">JavaScript</label>
+
+                    <br>
+
+                    <input type="checkbox" id="python" name="skills" value="python">
+                    <label for="python">Python</label>
+
+                    <br>
+
+                    <input type="checkbox" id="java" name="skills" value="java">
+                    <label for="java">Java</label>
+
+                    <br>
+
+                    <input type="checkbox" id="sql" name="skills" value="sql">
+                    <label for="sql">SQL</label>
+
+                    <br><br>
+
+                    <label for="experience">Experience Level:</label>
+
+                    <input type="range" id="experience" name="experience" min="0" max="10" value="5">
+
+                    <p>Scale: 0 = Beginner, 10 = Advanced</p>
+
+                </fieldset>
+
+                <br>
+
+                <!-- Additional Information -->
+                <fieldset>
+
+                    <legend>Additional Information</legend>
+
+                    <label for="profile">Upload Profile Picture:</label>
+
+                    <input type="file" id="profile" name="profile" accept="image/*">
+
+                    <br><br>
+
+                    <label for="color">Favorite Color:</label>
+
+                    <input type="color" id="color" name="color" value="#008000">
+
+                    <br><br>
+
+                    <label for="website">Personal Website:</label>
+
+                    <input type="url" id="website" name="website" placeholder="https://example.com">
+
+                </fieldset>
+
+                <br>
+
+                <!-- Interview Preferences -->
+                <fieldset>
+
+                    <legend>Interview Preferences</legend>
+
+                    <label for="interview-time">
+                        Preferred Interview Time:
+                    </label>
+
+                    <input type="time" id="interview-time" name="interview-time" required>
+
+                    <br><br>
+
+                    <label for="available-date">
+                        Available Date:
+                    </label>
+
+                    <input type="date" id="available-date" name="available-date" min="2026-12-17" max="2027-12-31"
+                        required>
+
+                </fieldset>
+
+                <br>
+
+                <!-- Form Buttons -->
+                <button type="submit">
+                    Submit Registration
+                </button>
+
+                <button type="reset">
+                    Reset Form
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Student Registration System.</p>
+    </footer>
+
+</body>
+
+</html>

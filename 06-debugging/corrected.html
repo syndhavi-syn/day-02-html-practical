@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student information portal">
+    <title>Student Information Portal</title>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Student Information Portal</h1>
+        <p>Welcome to our academic website.</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#student-records">Students</a></li>
+            <li><a href="#enquiry">Enquiry</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- Home Section -->
+        <section id="home">
+
+            <h2>Welcome to the Student Portal</h2>
+
+            <p>
+                This portal provides student information
+                and academic records.
+            </p>
+
+            <div>
+                Students can view their academic records here.
+            </div>
+
+            <img src="assets/student.jpg" alt="Student studying in a computer laboratory" width="200">
+
+        </section>
+
+        <!-- Student Records -->
+        <section id="student-records">
+
+            <h2>Student Records</h2>
+
+            <table>
+
+                <caption>Sample Student Information</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Student Name</th>
+                        <th scope="col">Roll Number</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Ananya Sharma</td>
+                        <td>26CSE001</td>
+                    </tr>
+
+                    <tr>
+                        <td>Rahul Kumar</td>
+                        <td>26CSE002</td>
+                    </tr>
+
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Total Students: 2</td>
+                    </tr>
+                </tfoot>
+
+            </table>
+
+        </section>
+
+        <!-- Student Enquiry -->
+        <section id="enquiry">
+
+            <h2>Student Enquiry Form</h2>
+
+            <form action="#" method="get">
+
+                <fieldset>
+
+                    <legend>Student Details</legend>
+
+                    <label for="name">Full Name:</label>
+
+                    <input type="text" id="name" name="name" placeholder="Enter your name" minlength="3" maxlength="50"
+                        required>
+
+                    <br><br>
+
+                    <label for="email">Email:</label>
+
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                    <br><br>
+
+                    <label for="percentage">Percentage:</label>
+
+                    <input type="number" id="percentage" name="percentage" min="0" max="100" required>
+
+                    <br><br>
+
+                    <button type="submit">Submit Form</button>
+
+                    <button type="reset">Reset Form</button>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+
+        <!-- Contact Information -->
+        <section id="contact">
+
+            <h2>Contact Information</h2>
+
+            <p>Email: students@example.com</p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>&copy; 2026 Student Information Portal.</p>
+
+        <p>
+            <a href="#home">Back to Top</a>
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
